@@ -1,6 +1,9 @@
 # Environment & secrets
 .env
 
+# Claude Code local config
+.claude/
+
 # Runtime state
 batch_state.json
 results/
