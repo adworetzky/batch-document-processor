@@ -1,0 +1,25 @@
+{
+  "templates": [
+    {
+      "name": "Summarize Document",
+      "prompt": "Please provide a brief summary of this document, including the main theme, key points, and any notable details.",
+      "model": "claude-haiku-4-5-20251001",
+      "include_text": true,
+      "include_images": false
+    },
+    {
+      "name": "Describe Cartoon",
+      "prompt": "Describe this cartoon image in detail: the subject, style, mood, and any text or captions visible.",
+      "model": "claude-haiku-4-5-20251001",
+      "include_text": false,
+      "include_images": true
+    },
+    {
+      "name": "Extract Key Themes",
+      "prompt": "Read this document and identify the 3-5 key themes or topics. List each theme with a brief explanation.",
+      "model": "claude-sonnet-4-6",
+      "include_text": true,
+      "include_images": false
+    }
+  ]
+}
